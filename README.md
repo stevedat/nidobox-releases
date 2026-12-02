@@ -1,30 +1,31 @@
 <p align="center">
-  <img src="assets/OG-Banner-1200x630.png" alt="NidoBox — NTFS Read/Write, NidoDrop LAN & Native Desktop Utility Suite" width="100%" />
+  <img src="assets/OG-Banner-1200x630.png" alt="NidoBox — Turn any iPad or tablet into a wireless touch display (macOS, Windows & Linux)" width="100%" />
 </p>
 
 <p align="center">
   <strong>English</strong> · <a href="docs/README.vi.md">Tiếng Việt</a> · <a href="docs/README.ja.md">日本語</a> · <a href="docs/README.ko.md">한국어</a> · <a href="docs/README.zh.md">简体中文</a> · <a href="docs/README.th.md">ไทย</a> · <a href="docs/README.id.md">Indonesia</a> · <a href="docs/README.de.md">Deutsch</a> · <a href="docs/README.es.md">Español</a> · <a href="docs/README.it.md">Italiano</a> · <a href="docs/README.pt.md">Português</a>
 </p>
 
-# NidoBox — NTFS Read/Write, NidoDrop LAN & Native Desktop Utility Suite (macOS, Windows & Linux)
+# NidoBox — Wireless iPad/Tablet Touch Display, NidoDrop LAN, Cross-OS KVM & Native Utility Suite (macOS, Windows & Linux)
 
 [![Latest Release](https://img.shields.io/github/v/release/stevedat/nidobox-releases?style=flat-square&label=Release&color=10b981)](https://github.com/stevedat/nidobox-releases/releases/latest)
 [![macOS arm64 & x64](https://img.shields.io/badge/macOS_13%2B-arm64_%26_x64-38bdf8?style=flat-square&logo=apple)](https://github.com/stevedat/nidobox-releases/releases/latest)
 [![Windows x64 & ARM64](https://img.shields.io/badge/Windows_10%2F11-x64_%26_ARM64-0078D4?style=flat-square&logo=windows)](https://github.com/stevedat/nidobox-releases/releases/latest)
+[![Microsoft Store 7-Day Trial](https://img.shields.io/badge/Microsoft_Store-7--Day_Free_Trial-0ea5e9?style=flat-square&logo=microsoft)](https://apps.microsoft.com/detail/9PM024CLQ2W8)
 [![Linux x86_64 & ARM64](https://img.shields.io/badge/Linux-APT_%7C_deb_%7C_rpm_%7C_arch_%7C_flatpak-f97316?style=flat-square&logo=linux)](https://github.com/stevedat/nidobox-releases/releases/latest)
 [![Website](https://img.shields.io/badge/Website-tools.nido--holdings.com-6366f1?style=flat-square)](https://tools.nido-holdings.com)
 
-**NidoBox** is a fast native desktop utility suite for **macOS 13.0+** (SwiftUI), **Windows 10/11** (Rust + Tauri 2.0 + WebGPU), and **Linux** (GTK4/Libadwaita + static Rust musl), built as dedicated single-architecture packages with zero emulation overhead.
+**NidoBox** turns any **iPad, Android tablet, phone, or Smart TV browser** into a **wireless touch display** (zero app, zero cables, remote Touch-Back + Apple Silicon virtual 2nd screen) — packed inside a fast native desktop suite for **macOS 13.0+** (SwiftUI), **Windows 10/11** (Rust + Tauri 2.0 + WebGPU), and **Linux** (GTK4/Libadwaita + static Rust).
 
 ## Downloads
 
 | Platform & Silicon | Installer (`v1.5.12`) | Included Capabilities |
 | :--- | :--- | :--- |
-| **macOS Apple Silicon (`arm64`)** · M1–M4 | [**NidoBox-mac-arm64.dmg**](https://github.com/stevedat/nidobox-releases/releases/latest/download/NidoBox-mac-arm64.dmg) | Full Mac Suite: NTFS R/W, NidoDrop LAN + Live View & Touch-back, NidoKVM, Archive, Cleaner, Media, Capture + OCR, Record, Snap, Shelf (`10.6 MB`) |
+| **macOS Apple Silicon (`arm64`)** · M1–M4 | [**NidoBox-mac-arm64.dmg**](https://github.com/stevedat/nidobox-releases/releases/latest/download/NidoBox-mac-arm64.dmg) | Full Mac Suite: iPad Screen Share + Virtual 2nd Display + Touch-Back, NidoKVM, NTFS R/W, Capture + OCR, Record, Archive, Cleaner, Shelf (`10.6 MB`) |
 | **macOS Intel (`x86_64`)** | [**NidoBox-mac-x64.dmg**](https://github.com/stevedat/nidobox-releases/releases/latest/download/NidoBox-mac-x64.dmg) | Mac Core Edition: NTFS R/W, S.M.A.R.T. Health, NidoDrop LAN (`9.4 MB`) |
-| **Windows 10/11 x64 (`x86_64`)** · Intel & AMD | [**NidoBox-win-x64.exe**](https://github.com/stevedat/nidobox-releases/releases/latest/download/NidoBox-win-x64.exe) | Windows x64 Native: NidoDrop LAN + Live View/Touch-back, NidoKVM, Capture Studio (WebGPU + OCR), Batch Image, Archive, Low-RAM Tray (`3.1 MB`) |
-| **Windows 11 ARM64 (`aarch64`)** · Snapdragon X | [**NidoBox-win-arm64.exe**](https://github.com/stevedat/nidobox-releases/releases/latest/download/NidoBox-win-arm64.exe) | Windows ARM64 Native (Snapdragon X / Copilot+): Full Windows Suite, zero x64 emulation (`2.8 MB`) |
-| **Linux x86_64 (`amd64`)** · Debian/Ubuntu/Fedora/Arch | [**.deb**](https://github.com/stevedat/nidobox-releases/releases/latest/download/nidobox_1.5.11_amd64.deb) · [**.rpm**](https://github.com/stevedat/nidobox-releases/releases/latest/download/nidobox-1.5.11-1.x86_64.rpm) · [**.pkg.tar.zst**](https://github.com/stevedat/nidobox-releases/releases/latest/download/nidobox-1.5.11-1-x86_64.pkg.tar.zst) · [**.tar.gz**](https://github.com/stevedat/nidobox-releases/releases/latest/download/nidobox-1.5.11-linux-x86_64.tar.gz) | Linux x86_64 (Debian/Ubuntu, Fedora/openSUSE, Arch, Portable): GTK4 + Static Rust, NidoDrop Live View & Touch-back, NidoKVM (Wayland/X11), Capture + OCR, NidoImage, NidoArchive, NTFS Repair |
+| **Windows 10/11 x64 (`x86_64`)** · Intel & AMD | [**NidoBox-win-x64.exe**](https://github.com/stevedat/nidobox-releases/releases/latest/download/NidoBox-win-x64.exe) · [**MS Store (7-Day Trial)**](https://apps.microsoft.com/detail/9PM024CLQ2W8) | Windows x64 Native: iPad/Tablet Screen Share + Touch-Back, NidoKVM, Capture Studio (WebGPU + OCR), Batch Image, Archive, Low-RAM Tray (`3.1 MB`) |
+| **Windows 11 ARM64 (`aarch64`)** · Snapdragon X | [**NidoBox-win-arm64.exe**](https://github.com/stevedat/nidobox-releases/releases/latest/download/NidoBox-win-arm64.exe) | Windows ARM64 Native (Snapdragon X / Copilot+): Full Windows Suite with Touch-Back Screen Share, zero emulation (`2.8 MB`) |
+| **Linux x86_64 (`amd64`)** · Debian/Ubuntu/Fedora/Arch | [**.deb**](https://github.com/stevedat/nidobox-releases/releases/latest/download/nidobox_1.5.11_amd64.deb) · [**.rpm**](https://github.com/stevedat/nidobox-releases/releases/latest/download/nidobox-1.5.11-1.x86_64.rpm) · [**.pkg.tar.zst**](https://github.com/stevedat/nidobox-releases/releases/latest/download/nidobox-1.5.11-1-x86_64.pkg.tar.zst) · [**.tar.gz**](https://github.com/stevedat/nidobox-releases/releases/latest/download/nidobox-1.5.11-linux-x86_64.tar.gz) | Linux x86_64 (Debian/Ubuntu, Fedora/openSUSE, Arch, Portable): GTK4 + Static Rust, iPad/Browser Screen Share + Touch-Back, NidoKVM (Wayland/X11), Capture + OCR, NidoImage, NidoArchive, NTFS Repair |
 | **Linux ARM64 (`aarch64`)** · Ubuntu-Nido/RPi/ARM | [**.deb**](https://github.com/stevedat/nidobox-releases/releases/latest/download/nidobox_1.5.11_arm64.deb) · [**.rpm**](https://github.com/stevedat/nidobox-releases/releases/latest/download/nidobox-1.5.11-1.aarch64.rpm) · [**.pkg.tar.zst**](https://github.com/stevedat/nidobox-releases/releases/latest/download/nidobox-1.5.11-1-aarch64.pkg.tar.zst) · [**.tar.gz**](https://github.com/stevedat/nidobox-releases/releases/latest/download/nidobox-1.5.11-linux-aarch64.tar.gz) | Linux ARM64 (Apple VM, Raspberry Pi, ARM Laptops): Native aarch64 static Rust + GTK4 suite |
 
 ### Homebrew (macOS)
@@ -44,18 +45,22 @@ sudo apt update && sudo apt install -y nidobox
 
 ## Core Capabilities
 
+- **Wireless iPad & Tablet Touch Display (`macOS, Windows & Linux`):** Cast your full screen, single window, or Apple Silicon **virtual 2nd display** straight to Safari/Chrome via QR + 4-digit PIN with **zero receiver app** — enable **Remote Touch-Back** to tap, scroll, use a virtual trackpad, and type back into Windows, macOS Direct, or Linux over local Wi-Fi.
+- **Cross-OS NidoKVM & NidoDrop LAN (`macOS arm64, Windows & Linux`):** Share one mouse, keyboard, and 2-way clipboard across macOS, Windows, and Linux (Wayland & X11) at ~1.4 ms LAN latency with smart `Cmd ↔ Ctrl` mapping, plus high-speed QR file streaming.
 - **Kextless NTFS Read/Write (`macOS arm64 & x86_64`):** User-space `NTFS-3G` + `FUSE-T` mount in `/Volumes` without disabling SIP, S.M.A.R.T. health, and sleep/wake safe flush.
-- **NidoDrop LAN + Live View & Touch-back (`macOS, Windows & Linux`):** High-speed Wi-Fi file/clipboard transfer via QR + 4-digit PIN, plus Live View Image Stage, Screen Cast (and Apple Silicon Virtual Extend Display), and remote Touch-back from phones/tablets via a unified Web Receiver.
-- **Cross-OS NidoKVM (`macOS arm64, Windows & Linux`):** Seamless LAN mouse, keyboard, and clipboard sharing across macOS, Windows, and Linux (Wayland & X11) with edge switching, 4-digit PIN auth, and smart `Cmd ↔ Ctrl` mapping.
-- **Mac Studio Suite (`macOS arm64`):** Archive (`.zip`/`.7z`/`.rar`/`.iso`), Disk Cleaner, Batch Media Converter, Smart Screenshot Markup (Cinema Spotlight, Redact, Curved Callouts, AI Auto-Shield, on-demand OCR), Quick Record Studio (Filmstrip Trimmer, MP4/GIF), Window Snap, and Drop Shelf.
+- **Mac Studio Suite (`macOS arm64`):** Archive (`.zip`/`.7z`/`.rar`/`.iso`), Disk Cleaner, Batch Media Converter, Smart Screenshot Markup (Cinema Spotlight, Redact, Curved Callouts, AI Auto-Shield, on-demand OCR), Quick Record Studio (Filmstrip Trimmer, MP4/GIF/.SRT), Window Snap, and Drop Shelf.
 - **Windows & Linux Native Editions (`x64 & ARM64`) + Ultra-Low RAM Engine:** ~3 MB Rust + WebGPU Windows app and GTK4/Libadwaita + static musl Linux suite with Kiri-inspired memory management: tray WebView2 teardown (~0 MB UI RAM when closed), compressed Capture Studio undo, 60s idle buffer sleep, and RAM-adaptive batch image workers.
 - **Windows Stability, OCR & Store 7-Day Free Trial (`v1.5.12`):** Fixed Windows WebView2 region capture (`HRESULT 0x8007139F`), ghost-free DWM fullscreen capture, non-blocking offline Windows OCR (dedicated MTA worker + timeout), NidoDrop QR container & Capture Studio export-bar layout polish, and full Sen Việt (`VieLotusIM`) Plus/Pro Full auto-detection (plus 7-day Microsoft Store free trial).
 
 ## Interface
 
-| NTFS Read/Write & Drop Shelf HUD | NidoDrop LAN QR Transfer |
+<p align="center">
+  <img src="assets/demo-ipad-touch-cast.gif" alt="NidoBox Wireless iPad & Tablet Screen Share with Remote Touch-Back Demo" width="100%" />
+</p>
+
+| Wireless Screen Cast & iPad Touch-Back | NTFS Read/Write & Drop Shelf HUD |
 | :---: | :---: |
-| <img src="assets/screenshots/01_ntfs_drives_rw.png" width="100%" alt="NidoBox NTFS Read/Write & Drop Shelf" /> | <img src="assets/screenshots/02_nidodrop_lan_qr.png" width="100%" alt="NidoDrop LAN Transfer" /> |
+| <img src="assets/screenshots/02_nidodrop_lan_qr.png" width="100%" alt="NidoBox Wireless Screen Cast and iPad Touch-Back" /> | <img src="assets/screenshots/01_ntfs_drives_rw.png" width="100%" alt="NidoBox NTFS Read/Write & Drop Shelf" /> |
 | **Smart Screenshot Markup & Auto-Shield** | **Quick Record Studio & Video Trimmer** |
 | <img src="assets/screenshots/05_smart_capture_markup.png" width="100%" alt="NidoBox Smart Capture Markup" /> | <img src="assets/screenshots/06_quick_record_studio.png" width="100%" alt="NidoBox Quick Record Studio" /> |
 | **Auto-Updater & System Settings** | **Batch Media, Archive & Companion Apps** |
