@@ -18,7 +18,7 @@
 
 ## Downloads
 
-| Plataforma e Arquitetura | Instalador (`v1.5.11`) | Recursos Incluídos |
+| Plataforma e Arquitetura | Instalador (`v1.5.12`) | Recursos Incluídos |
 | :--- | :--- | :--- |
 | **macOS Apple Silicon (`arm64`)** · M1–M4 | [**NidoBox-mac-arm64.dmg**](https://github.com/stevedat/nidobox-releases/releases/latest/download/NidoBox-mac-arm64.dmg) | Mac Suíte Completa: NTFS L/G, NidoDrop LAN, Arquivos, Limpeza, Mídia, Captura + OCR, Snap (`10.6 MB`) |
 | **macOS Intel (`x86_64`)** | [**NidoBox-mac-x64.dmg**](https://github.com/stevedat/nidobox-releases/releases/latest/download/NidoBox-mac-x64.dmg) | Mac Edição Core: NTFS L/G, S.M.A.R.T., NidoDrop LAN (`9.4 MB`) |
