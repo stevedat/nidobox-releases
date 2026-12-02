@@ -18,7 +18,7 @@
 
 ## Tải Bộ Cài
 
-| Hệ điều hành & Chip | Bộ cài (`v1.5.11`) | Tính năng bao gồm |
+| Hệ điều hành & Chip | Bộ cài (`v1.5.12`) | Tính năng bao gồm |
 | :--- | :--- | :--- |
 | **macOS Apple Silicon (`arm64`)** · M1–M4 | [**NidoBox-mac-arm64.dmg**](https://github.com/stevedat/nidobox-releases/releases/latest/download/NidoBox-mac-arm64.dmg) | Bản Mac đầy đủ: NTFS R/W, NidoDrop LAN + Live View/Touch-back, NidoKVM, Giải nén, Dọn đĩa, Media, Chụp + OCR, Quay màn hình, Cửa sổ, Khay tạm (`10.6 MB`) |
 | **macOS Intel (`x86_64`)** | [**NidoBox-mac-x64.dmg**](https://github.com/stevedat/nidobox-releases/releases/latest/download/NidoBox-mac-x64.dmg) | Bản Mac cốt lõi: NTFS R/W, S.M.A.R.T., NidoDrop LAN (`9.4 MB`) |
@@ -49,7 +49,7 @@ sudo apt update && sudo apt install -y nidobox
 - **NidoKVM Đa Nền Tảng (`macOS arm64, Windows & Linux`):** Chia sẻ chuột, bàn phím và clipboard mượt qua LAN giữa macOS, Windows và Linux (Wayland & X11), hỗ trợ chuyển cạnh màn hình, PIN 4 số và đổi phím `Cmd ↔ Ctrl` thông minh.
 - **Bộ Công Cụ Mac Studio (`macOS arm64`):** Giải nén/Nén (`.zip`/`.7z`/`.rar`/`.iso`), Dọn ổ đĩa, Chuyển đổi Media, Chụp thông minh (Tiêu điểm, Che mờ, Ghi chú ghim cong, Tự che AI, OCR theo yêu cầu), Biên tập nhanh bản ghi video, Chia cửa sổ và Khay tạm.
 - **Windows & Linux Native (`x64 & ARM64`) + Tối Ưu RAM Siêu Nhẹ:** Bộ cài ~3 MB trên Windows và gói đa distro trên Linux với cơ chế tối ưu bộ nhớ kiểu Kiri: hủy hẳn WebView2 khi đóng xuống Tray (~0 MB RAM UI), nén lịch sử Undo Capture Studio, tự ngủ xả buffer sau 60s rảnh và điều tiết luồng đổi ảnh theo RAM máy.
-- **Đồng Bộ UI/UX Đa Nền Tảng, NidoCast WebRTC & Telemetry Zero-PII (`v1.5.11`):** Hợp nhất giao diện 5 tab gọn gàng trên macOS, Windows & Linux với thương hiệu SenBoard, màn hình phụ WebRTC/PipeWire `/cast`, OCR Linux qua NidoAI Gateway & khay NidoOS siêu nhẹ, cùng thống kê Zero-PII theo `install_id` ngẫu nhiên (bản Store tắt hoàn toàn telemetry).
+- **Cập Nhật Windows, OCR & Dùng Thử Store 7 Ngày (`v1.5.12`):** Sửa lỗi chọn vùng chụp trên WebView2 (`HRESULT 0x8007139F`), loại bỏ bóng mờ cửa sổ khi chụp toàn màn hình (DWM), xử lý triệt để treo app khi bấm Scan OCR (chuyển sang luồng MTA + timeout), căn chỉnh lại mã QR NidoDrop không tràn khung & thanh xuất ảnh Capture Studio, tự nhận diện bộ gõ Sen Việt (`VieLotusIM`) cho gói Plus/Pro Full, và mở dùng thử 7 ngày trên Microsoft Store.
 
 ## Giao Diện
 
