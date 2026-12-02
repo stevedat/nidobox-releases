@@ -18,7 +18,7 @@
 
 ## Downloads
 
-| Platform & Silicon | Installer (`v1.5.11`) | Included Capabilities |
+| Platform & Silicon | Installer (`v1.5.12`) | Included Capabilities |
 | :--- | :--- | :--- |
 | **macOS Apple Silicon (`arm64`)** · M1–M4 | [**NidoBox-mac-arm64.dmg**](https://github.com/stevedat/nidobox-releases/releases/latest/download/NidoBox-mac-arm64.dmg) | Full Mac Suite: NTFS R/W, NidoDrop LAN + Live View & Touch-back, NidoKVM, Archive, Cleaner, Media, Capture + OCR, Record, Snap, Shelf (`10.6 MB`) |
 | **macOS Intel (`x86_64`)** | [**NidoBox-mac-x64.dmg**](https://github.com/stevedat/nidobox-releases/releases/latest/download/NidoBox-mac-x64.dmg) | Mac Core Edition: NTFS R/W, S.M.A.R.T. Health, NidoDrop LAN (`9.4 MB`) |
@@ -49,7 +49,7 @@ sudo apt update && sudo apt install -y nidobox
 - **Cross-OS NidoKVM (`macOS arm64, Windows & Linux`):** Seamless LAN mouse, keyboard, and clipboard sharing across macOS, Windows, and Linux (Wayland & X11) with edge switching, 4-digit PIN auth, and smart `Cmd ↔ Ctrl` mapping.
 - **Mac Studio Suite (`macOS arm64`):** Archive (`.zip`/`.7z`/`.rar`/`.iso`), Disk Cleaner, Batch Media Converter, Smart Screenshot Markup (Cinema Spotlight, Redact, Curved Callouts, AI Auto-Shield, on-demand OCR), Quick Record Studio (Filmstrip Trimmer, MP4/GIF), Window Snap, and Drop Shelf.
 - **Windows & Linux Native Editions (`x64 & ARM64`) + Ultra-Low RAM Engine:** ~3 MB Rust + WebGPU Windows app and GTK4/Libadwaita + static musl Linux suite with Kiri-inspired memory management: tray WebView2 teardown (~0 MB UI RAM when closed), compressed Capture Studio undo, 60s idle buffer sleep, and RAM-adaptive batch image workers.
-- **Unified Cross-Platform UI/UX, NidoCast WebRTC & Zero-PII Telemetry (`v1.5.11`):** Consolidated 5-tab interface across macOS, Windows & Linux with SenBoard companion branding, GNOME Wayland PipeWire/WebRTC `/cast` extended display, Linux NidoAI Gateway OCR & lightweight NidoOS tray delegation, plus Zero-PII random `install_id` telemetry (Store editions stay 100% zero-telemetry).
+- **Windows Stability, OCR & Store 7-Day Free Trial (`v1.5.12`):** Fixed Windows WebView2 region capture (`HRESULT 0x8007139F`), ghost-free DWM fullscreen capture, non-blocking offline Windows OCR (dedicated MTA worker + timeout), NidoDrop QR container & Capture Studio export-bar layout polish, and full Sen Việt (`VieLotusIM`) Plus/Pro Full auto-detection (plus 7-day Microsoft Store free trial).
 
 ## Interface
 
