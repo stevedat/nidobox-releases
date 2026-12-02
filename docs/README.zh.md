@@ -18,7 +18,7 @@
 
 ## 下载安装包
 
-| 系统与芯片架构 | 当前版本 (`v1.5.11`) | 包含功能 |
+| 系统与芯片架构 | 当前版本 (`v1.5.12`) | 包含功能 |
 | :--- | :--- | :--- |
 | **macOS Apple Silicon (`arm64`)** · M1–M4 | [**NidoBox-mac-arm64.dmg**](https://github.com/stevedat/nidobox-releases/releases/latest/download/NidoBox-mac-arm64.dmg) | Mac 完整套件：NTFS 读写、NidoDrop、解压、清理、媒体转换、截图 + OCR、录屏、分屏 (`10.6 MB`) |
 | **macOS Intel (`x86_64`)** | [**NidoBox-mac-x64.dmg**](https://github.com/stevedat/nidobox-releases/releases/latest/download/NidoBox-mac-x64.dmg) | Mac 核心版：NTFS 读写、S.M.A.R.T. 检测、NidoDrop 局域网传输 (`9.4 MB`) |
