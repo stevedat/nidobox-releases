@@ -1,0 +1,35 @@
+Copyright (c) 2026 NIDO HOLDINGS NEXT GENERATION COMPANY LIMITED.
+All Rights Reserved.
+
+PROPRIETARY AND CONFIDENTIAL SOURCE CODE
+
+This repository and the NidoBox software (including all source code, compiled
+binaries, user interfaces, visual assets, documentation, and build scripts,
+collectively the "Software") are the proprietary and confidential intellectual
+property of NIDO HOLDINGS NEXT GENERATION COMPANY LIMITED ("Licensor").
+
+1. NO OPEN-SOURCE LICENSE GRANTED
+No license is granted to copy, modify, publish, distribute, sublicense, sell,
+or create derivative works from the Software or its source code without the
+prior express written permission of Licensor.
+
+2. ANTI-REVERSE-ENGINEERING RESTRICTION
+Except to the extent expressly permitted by mandatory applicable law or by
+separate third-party open-source licenses listed in THIRD_PARTY_NOTICES.md,
+you may not reverse engineer, decompile, disassemble, decode, or otherwise
+attempt to derive or extract the source code of any proprietary component of
+the Software.
+
+3. END-USER LICENSE TERMS
+Installation and use of distributed NidoBox binaries are governed exclusively
+by the End-User License Agreement in TERMS.md (and, for Store distributions,
+the applicable Apple Mac App Store or Microsoft Store Standard Application
+License Terms).
+
+4. THIRD-PARTY OPEN-SOURCE COMPONENTS
+Separate third-party open-source libraries and standalone utilities distributed
+alongside specific builds remain governed by their respective licenses as
+documented in THIRD_PARTY_NOTICES.md. Nothing in this file restricts your
+rights under those separate open-source licenses.
+
+Contact: support@nido-holdings.com

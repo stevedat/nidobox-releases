@@ -14,7 +14,7 @@
 
 ## 2. Restrictions & Open-Source Carve-Out
 
-You may not repackage, sell, sublicense, or strip code signatures from the proprietary NidoBox application bundle. Nothing in this Agreement limits your rights under applicable open-source licenses documented in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+Except to the extent expressly permitted by mandatory applicable law or by the separate open-source licenses documented in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), you may not: (a) repackage, redistribute, sell, rent, lease, or sublicense the proprietary NidoBox application bundle; (b) reverse engineer, decompile, disassemble, or attempt to extract the source code of any proprietary component of the Application; or (c) strip cryptographic code signatures, copyright notices, or security sandboxes. Nothing in this Agreement limits your rights under applicable open-source licenses documented in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ## 3. User Responsibilities
 
