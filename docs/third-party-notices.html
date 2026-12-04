@@ -112,11 +112,11 @@
 
         <h2>3. Direct macOS Installer Edition only (<code>.dmg</code> outside Mac App Store)</h2>
         <p>
-          Only the standalone Direct macOS <code>.dmg</code> edition bundles separate user-space command-line utilities for external NTFS volume mounting (excluded from the Mac App Store edition):
+          Only the standalone Direct macOS <code>.dmg</code> edition bundles separate, unmodified command-line utilities for external NTFS volume operations (excluded completely from the Mac App Store edition). NidoBox does <strong>not</strong> bundle or redistribute FUSE-T:
         </p>
         <ul>
-          <li><strong>Tuxera NTFS-3G</strong> (<code>ntfs-3g</code>, <code>ntfsfix</code>, <code>ntfslabel</code>, <code>mkntfs</code>, <code>libntfs-3g</code>) — GNU General Public License v2 (GPLv2) / GNU Lesser General Public License v2 (LGPLv2), executed as an unmodified separate process. Upstream source: <a href="https://github.com/tuxera/ntfs-3g" rel="noopener">github.com/tuxera/ntfs-3g</a>. Written inquiries for corresponding GPL source code of bundled unmodified binaries may also be sent to <a href="mailto:support@nido-holdings.com">support@nido-holdings.com</a>.</li>
-          <li><strong>FUSE-T</strong> (<code>libfuse-t.dylib</code>, <code>go-nfsv4</code>) — Distributed under the FUSE-T license terms preserving upstream copyright notices (<a href="https://github.com/macos-fuse-t/fuse-t" rel="noopener">github.com/macos-fuse-t/fuse-t</a>).</li>
+          <li><strong>Tuxera NTFS-3G</strong> (<code>ntfs-3g</code>, <code>ntfsfix</code>, <code>ntfslabel</code>, <code>mkntfs</code>) — GNU General Public License v2 or later (<strong>GPLv2+</strong>), executed strictly as unmodified separate user-space command-line processes. Upstream source: <a href="https://github.com/tuxera/ntfs-3g" rel="noopener">github.com/tuxera/ntfs-3g</a>. The verbatim GPLv2 license text (<code>COPYING-GPLv2-NTFS3G.txt</code>) and a 3-year Written Offer (<code>WRITTEN-OFFER-NTFS3G.txt</code>) for corresponding source code are bundled inside <code>NidoBox.app/Contents/Resources/Licenses/</code>, and inquiries may also be sent to <a href="mailto:support@nido-holdings.com">support@nido-holdings.com</a>.</li>
+          <li><strong>Optional user-installed system FUSE layer (macOS 13–15.3):</strong> NidoBox does not bundle or distribute FUSE-T (<code>go-nfsv4</code>, <code>libfuse-t.dylib</code>). On macOS versions prior to native Apple <code>FSKit</code> (macOS 15.4+), users may optionally install FUSE-T independently from <a href="https://github.com/macos-fuse-t/fuse-t" rel="noopener">github.com/macos-fuse-t/fuse-t</a> under its own upstream license terms.</li>
         </ul>
 
         <h2>4. Linux Multi-Distro Edition (<code>com.nidoholdings.NidoBox</code>)</h2>
@@ -197,11 +197,11 @@
 
         <h2>3. Chỉ riêng bộ cài macOS trực tiếp ngoài Store (<code>.dmg</code>)</h2>
         <p>
-          Chỉ phiên bản <code>.dmg</code> tải trực tiếp ngoài Mac App Store mới đi kèm bộ tiện ích tiến trình độc lập phục vụ đọc/ghi ổ cứng NTFS:
+          Chỉ phiên bản <code>.dmg</code> tải trực tiếp ngoài Mac App Store mới đi kèm bộ tiện ích dòng lệnh độc lập nguyên bản cho thao tác ổ đĩa NTFS (loại bỏ hoàn toàn khỏi bản Mac App Store). NidoBox <strong>không</strong> đóng gói hay phân phối FUSE-T:
         </p>
         <ul>
-          <li><strong>Tuxera NTFS-3G</strong> — Giấy phép GNU GPLv2 / LGPLv2, thực thi dưới dạng tiến trình dòng lệnh độc lập nguyên bản (<a href="https://github.com/tuxera/ntfs-3g" rel="noopener">github.com/tuxera/ntfs-3g</a>).</li>
-          <li><strong>FUSE-T</strong> — Phân phối theo điều khoản giấy phép FUSE-T bảo toàn thông tin tác giả gốc (<a href="https://github.com/macos-fuse-t/fuse-t" rel="noopener">github.com/macos-fuse-t/fuse-t</a>).</li>
+          <li><strong>Tuxera NTFS-3G</strong> (<code>ntfs-3g</code>, <code>ntfsfix</code>, <code>ntfslabel</code>, <code>mkntfs</code>) — Giấy phép GNU General Public License v2 trở lên (<strong>GPLv2+</strong>), thực thi hoàn toàn dưới dạng tiến trình dòng lệnh độc lập nguyên bản (<a href="https://github.com/tuxera/ntfs-3g" rel="noopener">github.com/tuxera/ntfs-3g</a>). Toàn văn GPLv2 (<code>COPYING-GPLv2-NTFS3G.txt</code>) cùng Đề nghị cung cấp mã nguồn 3 năm (<code>WRITTEN-OFFER-NTFS3G.txt</code>) được đính kèm trong <code>NidoBox.app/Contents/Resources/Licenses/</code>.</li>
+          <li><strong>Lớp FUSE hệ thống do người dùng tự cài đặt (tùy chọn trên macOS 13–15.3):</strong> NidoBox không đóng gói hay phân phối FUSE-T (<code>go-nfsv4</code>, <code>libfuse-t.dylib</code>). Trên các bản macOS trước Apple <code>FSKit</code> (macOS 15.4+), người dùng có thể tự cài đặt FUSE-T độc lập từ <a href="https://github.com/macos-fuse-t/fuse-t" rel="noopener">github.com/macos-fuse-t/fuse-t</a> theo điều khoản của tác giả gốc.</li>
         </ul>
 
         <h2>4. Phiên bản Linux đa bản phân phối (<code>com.nidoholdings.NidoBox</code>)</h2>
