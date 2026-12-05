@@ -144,9 +144,9 @@
           </table>
         </div>
 
-        <h3>Zero-PII update check design (Direct Editions only)</h3>
+        <h3>Zero-PII update check &amp; optional product analytics design (Direct Editions only)</h3>
         <p>
-          When Direct Desktop Editions check for software updates via our Cloudflare Edge endpoint (<code>nidobox-telemetry</code>), the service resolves the right installer for your CPU architecture (such as Apple Silicon <code>arm64</code> vs. Intel <code>x86_64</code>, or Windows <code>ARM64</code> vs. <code>x64</code>) and computes aggregate version health counts using a <strong>rotating daily and monthly HMAC-SHA256 digest</strong>. Raw IP addresses, hardware serial numbers, MAC addresses, device names, and persistent cross-month identifiers are <strong>never stored</strong>. Aggregated operational counters automatically expire within 90 days. You can disable automatic update checks at any time in NidoBox Settings.
+          When Direct Desktop Editions check for software updates via our Cloudflare Edge endpoint (<code>nidobox-telemetry</code>), the service resolves the right installer for your CPU architecture and computes aggregate version health, install-cohort retention (first-seen version/date), and strictly aggregated integer feature-group usage counts using a <strong>rotating daily and monthly HMAC-SHA256 digest</strong> keyed by a random app-local UUID. Raw IP addresses, hardware serial numbers, MAC addresses, device names, file paths, window titles, user content, and persistent cross-month device identifiers are <strong>never stored or transmitted</strong>, and per-feature counters contain zero device identifiers. Aggregated operational counters automatically expire within 90 days, and you can disable analytics at any time using the <strong>Share anonymous usage stats</strong> toggle in NidoBox Settings (or <code>NIDOBOX_NO_TRACK=1</code> / <code>~/.config/nidobox/no-track</code>).
         </p>
 
         <h2 id="feedback">5. Voluntary user feedback and support requests</h2>
@@ -342,9 +342,9 @@
           </table>
         </div>
 
-        <h3>Cơ chế kiểm tra cập nhật ẩn danh Zero-PII (Chỉ áp dụng bản cài trực tiếp)</h3>
+        <h3>Cơ chế kiểm tra cập nhật &amp; thống kê tính năng ẩn danh Zero-PII (Chỉ áp dụng bản cài trực tiếp)</h3>
         <p>
-          Trên bản cài đặt trực tiếp ngoài Store, khi ứng dụng kiểm tra bản cập nhật mới qua Cloudflare Edge (<code>nidobox-telemetry</code>), hệ thống chỉ đối chiếu kiến trúc vi xử lý (<code>arm64</code> / <code>x86_64</code>) và đếm số lượng phiên bản hoạt động bằng <strong>mã băm xoay vòng theo ngày/tháng HMAC-SHA256 một chiều</strong>. Địa chỉ IP gốc, số sê-ri phần cứng, địa chỉ MAC, tên máy tính và mã định danh cố định xuyên tháng <strong>tuyệt đối không được lưu trữ</strong>. Số liệu tổng hợp tự động xoá sau tối đa 90 ngày, và bạn có thể tắt kiểm tra cập nhật tự động bất cứ lúc nào trong phần Cài đặt.
+          Trên bản cài đặt trực tiếp ngoài Store, khi ứng dụng kiểm tra bản cập nhật mới qua Cloudflare Edge (<code>nidobox-telemetry</code>), hệ thống chỉ đối chiếu kiến trúc vi xử lý và tổng hợp sức khoẻ phiên bản, nhóm phiên bản cài đặt đầu tiên cũng như bộ đếm số nguyên tổng hợp theo nhóm tính năng bằng <strong>mã băm xoay vòng theo ngày/tháng HMAC-SHA256 một chiều</strong> dựa trên UUID ngẫu nhiên tự sinh nội bộ trong app. Địa chỉ IP gốc, số sê-ri phần cứng, địa chỉ MAC, tên máy tính, đường dẫn tệp, tiêu đề cửa sổ, nội dung người dùng và mã định danh cố định xuyên tháng <strong>tuyệt đối không bao giờ được lưu trữ hay gửi ra ngoài</strong>; bảng đếm tính năng hoàn toàn không chứa định danh thiết bị. Số liệu tổng hợp tự động xoá sau tối đa 90 ngày, và bạn có thể tắt chia sẻ bất cứ lúc nào bằng tuỳ chọn <strong>Chia sẻ thống kê sử dụng ẩn danh</strong> trong phần Cài đặt (hoặc đặt <code>NIDOBOX_NO_TRACK=1</code> / tạo tệp <code>~/.config/nidobox/no-track</code>).
         </p>
 
         <h2 id="vi-feedback">5. Phản hồi và yêu cầu hỗ trợ tự nguyện từ người dùng</h2>

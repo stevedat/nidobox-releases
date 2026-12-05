@@ -1,7 +1,7 @@
 # Privacy Policy — NidoBox
 
 **Effective date:** November 18, 2026  
-**Last updated:** November 18, 2026  
+**Last updated:** December 5, 2026  
 **Data Controller:** NIDO HOLDINGS NEXT GENERATION COMPANY LIMITED (`support@nido-holdings.com`)  
 **Web version:** https://stevedat.github.io/nidobox-releases/privacy.html
 
@@ -20,9 +20,9 @@
 | :--- | :--- | :--- |
 | **Apple Mac App Store** (`com.nido.box.mas`) | **None** | Apple Mac App Store |
 | **Microsoft Store** (Windows 10/11 Store build) | **None** | Microsoft Store |
-| **Direct Desktop Installers** (`.dmg`, `.exe`, `.deb`) | Zero-PII update manifest check (`latest-mac.json` / `latest-win.json`) via Cloudflare Edge / GitHub Releases (can be disabled in Settings) | Signed GitHub Releases |
+| **Direct Desktop Installers** (`.dmg`, `.exe`, `.deb`, `.rpm`, `.pkg.tar.zst`, `.tar.gz`) | Optional Zero-PII update manifest check (`latest-mac.json` / `latest-win.json` / `latest-linux.json`) & aggregated integer feature counters via Cloudflare Edge (toggleable in Settings) | Signed GitHub Releases |
 
-On Direct Desktop Editions, update checks use a rotating daily/monthly one-way HMAC-SHA256 digest solely to resolve CPU architecture (`arm64` / `x86_64`) and count active versions. Raw IP addresses, hardware serial numbers, MAC addresses, and persistent cross-month IDs are never stored, and operational counters expire automatically within 90 days.
+On Direct Desktop Editions, update checks use a rotating daily/monthly one-way HMAC-SHA256 digest (keyed by an app-local random UUID `install_id` or fallback IP hash), along with your initial install version/date (`fv`, `fd`) and aggregated integer counts of feature group invocations (`f`, such as capture, record, video/GIF export, OCR, NidoDrop, KVM, batch image, archive, or NTFS repair). Raw IP addresses, raw `install_id` values, hardware serial numbers, MAC addresses, device names, file paths, window titles, and user content are never stored or transmitted, per-feature counters carry zero device identifiers, operational counters expire automatically within 90 days, and you can opt out at any time via **Share anonymous usage stats** in Settings (or `NIDOBOX_NO_TRACK=1` / `~/.config/nidobox/no-track`).
 
 ## 3. Voluntary User Feedback
 

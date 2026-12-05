@@ -21,6 +21,7 @@ Compiled in native Swift 6 against official Apple macOS system frameworks (`Swif
 
 - **Tuxera NTFS-3G (`ntfs-3g`, `ntfsfix`, `ntfslabel`, `mkntfs`)** — GNU General Public License v2 or later (**GPLv2+**), executed strictly as unmodified separate command-line processes (`https://github.com/tuxera/ntfs-3g`). The verbatim GNU GPLv2 license text (`COPYING-GPLv2-NTFS3G.txt`) and a 3-year Written Offer (`WRITTEN-OFFER-NTFS3G.txt`) for corresponding source code are bundled inside `NidoBox.app/Contents/Resources/Licenses/`.
 - **Optional User-Installed System FUSE Layer (`macOS 13–15.3`):** NidoBox does **not** bundle or distribute FUSE-T (`go-nfsv4`, `libfuse-t.dylib`). On macOS versions prior to Apple `FSKit` (macOS 15.4+), users may optionally install FUSE-T independently from its upstream release (`https://github.com/macos-fuse-t/fuse-t`) under its own upstream license terms.
+- **Crisp & FreeDisplay Display Control Adaptation (Direct Apple Silicon only):** Portions of NidoBox's external display DDC/CI (`IOAVService`) and HiDPI override workflow are adapted from [Crisp](https://github.com/didriksg/Crisp) (Copyright © 2026 Didrik Galteland) and [FreeDisplay](https://github.com/huberdf/FreeDisplay) (Copyright © huberdf and contributors) under the **MIT License**. Verbatim MIT license notices are bundled in `NidoBox.app/Contents/Resources/Licenses/LICENSE-MIT-CRISP.txt`.
 
 ## 4. Linux Multi-Distro Edition (`com.nidoholdings.NidoBox`)
 
