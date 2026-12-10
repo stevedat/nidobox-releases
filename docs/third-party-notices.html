@@ -56,7 +56,7 @@
       <div class="prose">
         <h2>1. Apple Mac App Store Edition (<code>com.nido.box.mas</code>)</h2>
         <p>
-          The Mac App Store edition is built in native Swift 6 against official Apple macOS system frameworks (<code>SwiftUI</code>, <code>AppKit</code>, <code>ScreenCaptureKit</code>, <code>Vision</code>, <code>Speech</code>, <code>AVFoundation</code>, <code>Network</code>, <code>DiskArbitration</code>) and dynamically links macOS's built-in <code>libarchive</code>. No GPL or third-party kernel/FUSE binaries are bundled.
+          The Mac App Store edition is built in native Swift 6 against official Apple macOS system frameworks (<code>SwiftUI</code>, <code>AppKit</code>, <code>ScreenCaptureKit</code>, <code>Vision</code>, <code>Speech</code>, <code>AVFoundation</code>, <code>Network</code>, <code>Security</code>, <code>CryptoKit</code>, <code>DiskArbitration</code>) and dynamically links macOS's built-in <code>libarchive</code>. Zero GPL, UnRAR, or third-party kernel/FUSE binaries are bundled (optional LAN HTTPS uses Apple's native TLS stack; see Export Compliance disclosure <code>ITSAppUsesNonExemptEncryption = true</code>).
         </p>
         <ul>
           <li><strong>libarchive</strong> (macOS system dynamic library) — BSD 2-Clause License. Copyright © Tim Kientzle and contributors (<a href="https://www.libarchive.org/" rel="noopener">libarchive.org</a>).</li>
@@ -64,7 +64,7 @@
 
         <h2>2. Windows 10/11 Edition (<code>com.nido.box</code>)</h2>
         <p>
-          The Windows workbench combines a Rust backend and React interface built on permissively licensed open-source packages:
+          The Windows workbench combines a Rust backend and React interface built on permissively licensed open-source packages alongside RARLAB UnRAR extract-only support:
         </p>
         <div class="table-wrap">
           <table class="spec-table">
@@ -97,6 +97,11 @@
                 <td>Rust crates ecosystem (<a href="https://crates.io" rel="noopener">crates.io</a>)</td>
               </tr>
               <tr>
+                <td><strong>RARLAB UnRAR Source Code (v7.3.2)</strong></td>
+                <td>Freeware License (extract-only)</td>
+                <td><a href="https://www.rarlab.com/rar_add.htm" rel="noopener">rarlab.com/rar_add.htm</a> (Copyright © Alexander L. Roshal)</td>
+              </tr>
+              <tr>
                 <td><strong>qrcode, rqrr, tiny_http, serde</strong></td>
                 <td>MIT OR Apache-2.0</td>
                 <td>Rust crates ecosystem (<a href="https://crates.io" rel="noopener">crates.io</a>)</td>
@@ -109,10 +114,16 @@
             </tbody>
           </table>
         </div>
+        <p>
+          <strong>RARLAB UnRAR License Notice</strong> (full verbatim text bundled in <code>licenses/LICENSE-UNRAR-RARLAB.txt</code> / <code>Licenses/LICENSE-UNRAR-RARLAB.txt</code>):
+        </p>
+        <blockquote>
+          UnRAR source code may be used in any software to handle RAR archives without limitations free of charge, but cannot be used to develop RAR (WinRAR) compatible archiver and to re-create RAR compression algorithm, which is proprietary. Distribution of modified UnRAR source code in separate form or as a part of other software is permitted, provided that full text of this paragraph, starting from "UnRAR source code" words, is included in license, or in documentation if license is not available, and in source code comments of resulting package.
+        </blockquote>
 
         <h2>3. Direct macOS Installer Edition only (<code>.dmg</code> outside Mac App Store)</h2>
         <p>
-          Only the standalone Direct macOS <code>.dmg</code> edition bundles separate, unmodified command-line utilities for external NTFS volume operations (excluded completely from the Mac App Store edition). NidoBox does <strong>not</strong> bundle or redistribute FUSE-T:
+          Dynamically links macOS system <code>libarchive</code> (BSD 2-Clause; zero UnRAR code is bundled on macOS). Only the standalone Direct macOS <code>.dmg</code> edition bundles separate, unmodified command-line utilities for external NTFS volume operations (excluded completely from the Mac App Store edition). NidoBox does <strong>not</strong> bundle or redistribute FUSE-T:
         </p>
         <ul>
           <li><strong>Tuxera NTFS-3G</strong> (<code>ntfs-3g</code>, <code>ntfsfix</code>, <code>ntfslabel</code>, <code>mkntfs</code>) — GNU General Public License v2 or later (<strong>GPLv2+</strong>), executed strictly as unmodified separate user-space command-line processes. Upstream source: <a href="https://github.com/tuxera/ntfs-3g" rel="noopener">github.com/tuxera/ntfs-3g</a>. The verbatim GPLv2 license text (<code>COPYING-GPLv2-NTFS3G.txt</code>) and a 3-year Written Offer (<code>WRITTEN-OFFER-NTFS3G.txt</code>) for corresponding source code are bundled inside <code>NidoBox.app/Contents/Resources/Licenses/</code>, and inquiries may also be sent to <a href="mailto:support@nido-holdings.com">support@nido-holdings.com</a>.</li>
@@ -125,6 +136,7 @@
           The Linux edition ships a statically linked Rust engine (<code>nidobox-engine</code>, built on <code>nidobox-core</code> with MIT / Apache-2.0 crates and musl libc) paired with a native Python GTK4 / Libadwaita interface dynamically invoking system-provided desktop libraries:
         </p>
         <ul>
+          <li><strong>RARLAB UnRAR Source Code (v7.3.2)</strong> — Freeware License (non-OSI proprietary source freeware, Copyright © Alexander L. Roshal, <a href="https://www.rarlab.com/rar_add.htm" rel="noopener">rarlab.com/rar_add.htm</a>), statically compiled into <code>nidobox-engine</code> strictly for reading/extracting <code>.rar</code> archives (per the verbatim license paragraph quoted above; full license installed at <code>/usr/share/licenses/nidobox/LICENSE-UNRAR-RARLAB.txt</code>).</li>
           <li><strong>GTK4, Libadwaita, PyGObject, Pango</strong> — GNU LGPLv2.1+ (provided dynamically by your Linux distribution).</li>
           <li><strong>Tesseract OCR &amp; ntfs-3g (optional system packages)</strong> — Apache-2.0 and GPLv2+, invoked only as external system commands when installed by the user.</li>
         </ul>
@@ -142,7 +154,7 @@
       <div class="prose">
         <h2>1. Phiên bản Apple Mac App Store (<code>com.nido.box.mas</code>)</h2>
         <p>
-          Phiên bản Mac App Store được biên dịch bằng Swift 6 gốc dựa trên các framework chính thức của macOS (<code>SwiftUI</code>, <code>AppKit</code>, <code>ScreenCaptureKit</code>, <code>Vision</code>, <code>Speech</code>, <code>AVFoundation</code>, <code>Network</code>, <code>DiskArbitration</code>) và liên kết động với <code>libarchive</code> tích hợp sẵn của macOS. Tuyệt đối không đóng gói kèm bất kỳ tệp thực thi GPL hay FUSE nào.
+          Phiên bản Mac App Store được biên dịch bằng Swift 6 gốc dựa trên các framework chính thức của macOS (<code>SwiftUI</code>, <code>AppKit</code>, <code>ScreenCaptureKit</code>, <code>Vision</code>, <code>Speech</code>, <code>AVFoundation</code>, <code>Network</code>, <code>Security</code>, <code>CryptoKit</code>, <code>DiskArbitration</code>) và liên kết động với <code>libarchive</code> tích hợp sẵn của macOS. Tuyệt đối không đóng gói kèm bất kỳ tệp thực thi GPL, UnRAR hay FUSE nào (chế độ HTTPS LAN tùy chọn dùng TLS gốc của macOS; khai báo <code>ITSAppUsesNonExemptEncryption = true</code>).
         </p>
         <ul>
           <li><strong>libarchive</strong> (Thư viện hệ thống macOS) — Giấy phép BSD 2-Clause. Bản quyền © Tim Kientzle và các cộng tác viên (<a href="https://www.libarchive.org/" rel="noopener">libarchive.org</a>).</li>
@@ -150,7 +162,7 @@
 
         <h2>2. Phiên bản Windows 10/11 (<code>com.nido.box</code>)</h2>
         <p>
-          Phiên bản Windows sử dụng nhân xử lý Rust kết hợp giao diện React từ các gói mã nguồn mở cấp phép rộng rãi (MIT / Apache-2.0 / ISC):
+          Phiên bản Windows sử dụng nhân xử lý Rust kết hợp giao diện React từ các gói mã nguồn mở cấp phép rộng rãi (MIT / Apache-2.0 / ISC) cùng thành phần giải nén RARLAB UnRAR:
         </p>
         <div class="table-wrap">
           <table class="spec-table">
@@ -183,6 +195,11 @@
                 <td>Hệ sinh thái Rust (<a href="https://crates.io" rel="noopener">crates.io</a>)</td>
               </tr>
               <tr>
+                <td><strong>RARLAB UnRAR Source Code (v7.3.2)</strong></td>
+                <td>Giấy phép Freeware (chỉ giải nén)</td>
+                <td><a href="https://www.rarlab.com/rar_add.htm" rel="noopener">rarlab.com/rar_add.htm</a> (Bản quyền © Alexander L. Roshal)</td>
+              </tr>
+              <tr>
                 <td><strong>qrcode, rqrr, tiny_http, serde</strong></td>
                 <td>MIT OR Apache-2.0</td>
                 <td>Hệ sinh thái Rust (<a href="https://crates.io" rel="noopener">crates.io</a>)</td>
@@ -195,10 +212,16 @@
             </tbody>
           </table>
         </div>
+        <p>
+          <strong>Điều khoản gốc RARLAB UnRAR</strong> (toàn văn đính kèm tại <code>licenses/LICENSE-UNRAR-RARLAB.txt</code> / <code>Licenses/LICENSE-UNRAR-RARLAB.txt</code>):
+        </p>
+        <blockquote>
+          UnRAR source code may be used in any software to handle RAR archives without limitations free of charge, but cannot be used to develop RAR (WinRAR) compatible archiver and to re-create RAR compression algorithm, which is proprietary. Distribution of modified UnRAR source code in separate form or as a part of other software is permitted, provided that full text of this paragraph, starting from "UnRAR source code" words, is included in license, or in documentation if license is not available, and in source code comments of resulting package.
+        </blockquote>
 
         <h2>3. Chỉ riêng bộ cài macOS trực tiếp ngoài Store (<code>.dmg</code>)</h2>
         <p>
-          Chỉ phiên bản <code>.dmg</code> tải trực tiếp ngoài Mac App Store mới đi kèm bộ tiện ích dòng lệnh độc lập nguyên bản cho thao tác ổ đĩa NTFS (loại bỏ hoàn toàn khỏi bản Mac App Store). NidoBox <strong>không</strong> đóng gói hay phân phối FUSE-T:
+          Liên kết động với <code>libarchive</code> hệ thống (BSD 2-Clause; không nhúng UnRAR trên macOS). Chỉ phiên bản <code>.dmg</code> tải trực tiếp ngoài Mac App Store mới đi kèm bộ tiện ích dòng lệnh độc lập nguyên bản cho thao tác ổ đĩa NTFS (loại bỏ hoàn toàn khỏi bản Mac App Store). NidoBox <strong>không</strong> đóng gói hay phân phối FUSE-T:
         </p>
         <ul>
           <li><strong>Tuxera NTFS-3G</strong> (<code>ntfs-3g</code>, <code>ntfsfix</code>, <code>ntfslabel</code>, <code>mkntfs</code>) — Giấy phép GNU General Public License v2 trở lên (<strong>GPLv2+</strong>), thực thi hoàn toàn dưới dạng tiến trình dòng lệnh độc lập nguyên bản (<a href="https://github.com/tuxera/ntfs-3g" rel="noopener">github.com/tuxera/ntfs-3g</a>). Toàn văn GPLv2 (<code>COPYING-GPLv2-NTFS3G.txt</code>) cùng Đề nghị cung cấp mã nguồn 3 năm (<code>WRITTEN-OFFER-NTFS3G.txt</code>) được đính kèm trong <code>NidoBox.app/Contents/Resources/Licenses/</code>.</li>
@@ -211,6 +234,7 @@
           Phiên bản Linux kết hợp nhân Rust liên kết tĩnh (<code>nidobox-engine</code> từ <code>nidobox-core</code>, musl libc và các crate MIT / Apache-2.0) cùng giao diện gốc Python GTK4 / Libadwaita dùng thư viện hệ thống của bản phân phối:
         </p>
         <ul>
+          <li><strong>RARLAB UnRAR Source Code (v7.3.2)</strong> — Giấy phép Freeware (không thuộc OSI, Bản quyền © Alexander L. Roshal, <a href="https://www.rarlab.com/rar_add.htm" rel="noopener">rarlab.com/rar_add.htm</a>), tích hợp tĩnh trong <code>nidobox-engine</code> chỉ để đọc/giải nén tệp <code>.rar</code> (theo đoạn điều khoản nguyên văn ở trên; toàn văn đính kèm tại <code>/usr/share/licenses/nidobox/LICENSE-UNRAR-RARLAB.txt</code>).</li>
           <li><strong>GTK4, Libadwaita, PyGObject, Pango</strong> — Giấy phép GNU LGPLv2.1+ (cung cấp động bởi hệ điều hành Linux).</li>
           <li><strong>Tesseract OCR &amp; ntfs-3g (gói hệ thống tuỳ chọn)</strong> — Apache-2.0 và GPLv2+, chỉ được gọi dưới dạng lệnh hệ thống ngoài khi người dùng cài đặt.</li>
         </ul>
